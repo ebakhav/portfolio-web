@@ -5,6 +5,7 @@ import Contact from "@/pages/contact/contact.vue";
 import MainLayout from "@/layouts/MainLayout.vue";
 
 import { createRouter, createWebHashHistory } from "vue-router";
+import Works from "@/pages/projects/projects.vue";
 
 export const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -28,7 +29,12 @@ export const router = createRouter({
           path: "contact",
           name: "contact",
           component: Contact
-        }
+        },
+        {
+         path: "works",
+         name: "works",
+         component: Works
+},
       ]
     },
     {
