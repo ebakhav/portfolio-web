@@ -5,49 +5,32 @@
       <p class="eyebrow">MY CREATIVE PROJECTS</p>
       <h1>Selected Works</h1>
       <p class="description">
-        A collection of my visual and creative projects.
+        Explore my work across different creative fields.
       </p>
     </header>
 
-    <section class="projects-list">
+    <section class="categories">
 
-  <div class="project-item">
-    <div class="project-placeholder"></div>
-    <div class="project-info">
-      <p class="project-number">01 / 04</p>
-      <h2>Project 01</h2>
-      <p>Photography · 2026</p>
-    </div>
-  </div>
+      <RouterLink to="/works/video" class="category">
+        <span class="category-number">01</span>
+        <h2>Video</h2>
+        <span class="arrow">↗</span>
+      </RouterLink>
 
-  <div class="project-item reverse">
-    <div class="project-placeholder"></div>
-    <div class="project-info">
-      <p class="project-number">02 / 04</p>
-      <h2>Project 02</h2>
-      <p>Visual Art · 2026</p>
-    </div>
-  </div>
+      <RouterLink to="/works/photography" class="category">
+        <span class="category-number">02</span>
+        <h2>Photography</h2>
+        <span class="arrow">↗</span>
+      </RouterLink>
 
-  <div class="project-item">
-    <div class="project-placeholder"></div>
-    <div class="project-info">
-      <p class="project-number">03 / 04</p>
-      <h2>Project 03</h2>
-      <p>Multimedia · 2026</p>
-    </div>
-  </div>
+      <RouterLink to="/works/visual-art" class="category">
+        <span class="category-number">03</span>
+        <h2>Visual Art</h2>
+        <span class="arrow">↗</span>
+      </RouterLink>
 
-  <div class="project-item reverse">
-    <div class="project-placeholder"></div>
-    <div class="project-info">
-      <p class="project-number">04 / 04</p>
-      <h2>Project 04</h2>
-      <p>Creative Direction · 2026</p>
-    </div>
-  </div>
+    </section>
 
-</section>
   </main>
 </template>
 
@@ -79,43 +62,67 @@ h1 {
   color: #777;
 }
 
-.projects-list {
+
+
+
+
+.categories {
   display: flex;
   flex-direction: column;
-  gap: 100px;
+  margin-top: 80px;
 }
 
-.project-item {
+.category {
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
+  grid-template-columns: 80px 1fr 40px;
   align-items: center;
-  gap: 8%;
+  padding: 35px 0;
+  border-top: 1px solid #d8d5cf;
+  text-decoration: none;
+  color: inherit;
+  transition: padding 0.3s ease;
 }
 
-.project-placeholder {
-  width: 100%;
-  aspect-ratio: 4 / 3;
-  background-color: #e9e6e0;
+.category:last-child {
+  border-bottom: 1px solid #d8d5cf;
 }
 
-.project-info {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
+.category:hover {
+  padding-left: 15px;
 }
 
-.project-number {
-  font-size: 10px;
-  letter-spacing: 2px;
+.category-number {
+  font-size: 11px;
   color: #888;
 }
 
-.project-info h2 {
+.category h2 {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 36px;
   font-weight: 400;
-  margin: 10px 0;
+  font-size: 48px;
+  margin: 0;
 }
+
+.arrow {
+  font-size: 20px;
+  color: #888;
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .category {
+    grid-template-columns: 45px 1fr 30px;
+    padding: 25px 0;
+  }
+
+  .category h2 {
+    font-size: 36px;
+  }
+}
+
+
+
+
 
 .project-info p:last-child {
   font-size: 12px;
