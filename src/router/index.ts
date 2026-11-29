@@ -6,6 +6,7 @@ import MainLayout from "@/layouts/MainLayout.vue";
 
 import { createRouter, createWebHashHistory } from "vue-router";
 import Works from "@/pages/projects/projects.vue";
+import VisualArt from "@/pages/projects/visual-art.vue";
 
 export const router = createRouter({
   history: createWebHashHistory(import.meta.env.BASE_URL),
@@ -15,6 +16,7 @@ export const router = createRouter({
       path: "/",
       component: MainLayout,
       children: [
+        
         {
           path: "",
           name: "home",
@@ -34,7 +36,12 @@ export const router = createRouter({
          path: "works",
          name: "works",
          component: Works
-},
+         },
+      {
+         path: "works/visual-art",
+         name: "visual-art",
+         component: VisualArt
+         },
       ]
     },
     {
