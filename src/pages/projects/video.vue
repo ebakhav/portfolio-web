@@ -1,6 +1,10 @@
 
 <template>
-  <main class="visual-art-page">
+    <main class="visual-art-page">
+    <RouterLink to="/works" class="back-link">
+  ← Back to Projects
+</RouterLink>
+  
 
     <header class="projects-header">
       <p class="eyebrow">MY CREATIVE PROJECTS</p>
@@ -70,8 +74,21 @@
 </template>
 
 <style scoped>
+.back-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #777;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 45px;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: #222;
+}
 .visual-art-page {
-  padding: 80px 12%;
+  padding: 35px 12% 60px;
   min-height: 100vh;
 }
 
