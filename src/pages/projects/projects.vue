@@ -6,9 +6,9 @@
 ];
 </script>
 <template>
-  <main class="min-h-screen px-[8%] py-4.5 md:px-[12%] md:py-[40%]">
+  <main class="min-h-screen px-[8%] py-[20px] md:px-[12%] md:py-[20px]">
 
-    <header class="mb:py-[35px]">
+    <header class="mb:py-[15px]">
       <p class="text-[11px] tracking-[3px] text-[#888]">
   MY CREATIVE PROJECTS
 </p>

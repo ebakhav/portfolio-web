@@ -14,12 +14,11 @@
         </p>
 
         <div class="mt-[25px] flex max-w-[500px] flex-wrap justify-center gap-2">
-          <span>Multimedia Artist</span>
-          <span>Photographer</span>
-          <span>Visual Artist</span>
-          <span>Director of Photography</span>
-          <span class="border border-[#e7e7e5] bg-[#f1f1ef] px-3 py-[9px] text-[10px] text-[#777]"></span>
-        </div>
+  <span class="border border-[#e7e7e5] bg-[#f1f1ef] px-3 py-[9px] text-[10px] text-[#777]">Multimedia Artist</span>
+  <span class="border border-[#e7e7e5] bg-[#f1f1ef] px-3 py-[9px] text-[10px] text-[#777]">Photographer</span>
+  <span class="border border-[#e7e7e5] bg-[#f1f1ef] px-3 py-[9px] text-[10px] text-[#777]">Visual Artist</span>
+  <span class="border border-[#e7e7e5] bg-[#f1f1ef] px-3 py-[9px] text-[10px] text-[#777]">Director of Photography</span>
+</div>
       </div>
     </div>
 
@@ -32,26 +31,4 @@
 </template>
 
 
-<style scoped>
-
-
-
-
-
-
-@media (max-width: 700px) {
-  .hero {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-left {
-    min-height: 350px;
-  }
-
-  .hero-right {
-    height: 500px;
-  }
-}
-
-</style>
 
