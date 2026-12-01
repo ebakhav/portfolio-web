@@ -1,157 +1,51 @@
+ <script setup lang="ts">
+ const categories = [
+  { number: "01", title: "Video", path: "/works/video" },
+  { number: "02", title: "Photography", path: "/works/photography" },
+  { number: "03", title: "Visual Art", path: "/works/visual-art" }
+];
+</script>
 <template>
-  <main class="project-page">
+  <main class="min-h-screen px-[8%] py-4.5 md:px-[12%] md:py-[40%]">
 
-    <header class="works-header">
-      <p class="eyebrow">MY CREATIVE PROJECTS</p>
-      <h1>Selected Works</h1>
-      <p class="description">
+    <header class="mb:py-[35px]">
+      <p class="text-[11px] tracking-[3px] text-[#888]">
+  MY CREATIVE PROJECTS
+</p>
+      <h1 class="editorial-title my-5 text-[56px] font-normal md:text-[76px]">
+  Selected Works
+      </h1>
+      <p class="text-[15px] text-[#777]">
         Explore my work across different creative fields.
       </p>
     </header>
 
-    <section class="categories">
+<section class="categories">
 
-      <RouterLink to="/works/video" class="category">
-        <span class="category-number">01</span>
-        <h2>Video</h2>
-        <span class="arrow">↗</span>
-      </RouterLink>
+  <RouterLink
+    v-for="category in categories"
+    :key="category.path"
+    :to="category.path"
+    class="category grid grid-cols-[45px_minmax(0,1fr)_30px] items-center border-t border-[#d8d5cf] py-[25px] text-inherit no-underline transition-all duration-300 hover:pl-[15px] last:border-b md:grid-cols-[80px_minmax(0,1fr)_40px] md:py-[35px]"
+  >
+    <span class="text-[11px] text-[#888]">
+      {{ category.number }}
+    </span>
 
-      <RouterLink to="/works/photography" class="category">
-        <span class="category-number">02</span>
-        <h2>Photography</h2>
-        <span class="arrow">↗</span>
-      </RouterLink>
+    <h2 class="editorial-title m-0 text-[36px] font-normal md:text-[48px]">
+       {{ category.title }}</h2>
 
-      <RouterLink to="/works/visual-art" class="category">
-        <span class="category-number">03</span>
-        <h2>Visual Art</h2>
-        <span class="arrow">↗</span>
-      </RouterLink>
+    <span class="text-right text-[20px] text-[#888]">↗</span>
+  </RouterLink>
 
-    </section>
+</section>
 
   </main>
 </template>
 
 <style scoped>
-.project-page {
-  padding: 80px 12%;
-  min-height: 100vh;
-}
-
-.works-header {
-  margin-bottom: 65px;
-}
-
-.eyebrow {
-  font-size: 11px;
-  letter-spacing: 3px;
-  color: #888;
-}
-
-h1 {
+ .editorial-title {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 76px;
-  font-weight: 400;
-  margin: 20px 0;
 }
 
-.description {
-  font-size: 15px;
-  color: #777;
-}
-
-
-
-
-
-.categories {
-  display: flex;
-  flex-direction: column;
-  margin-top: 80px;
-}
-
-.category {
-  display: grid;
-  grid-template-columns: 80px 1fr 40px;
-  align-items: center;
-  padding: 35px 0;
-  border-top: 1px solid #d8d5cf;
-  text-decoration: none;
-  color: inherit;
-  transition: padding 0.3s ease;
-}
-
-.category:last-child {
-  border-bottom: 1px solid #d8d5cf;
-}
-
-.category:hover {
-  padding-left: 15px;
-}
-
-.category-number {
-  font-size: 11px;
-  color: #888;
-}
-
-.category h2 {
-  font-family: 'Cormorant Garamond', serif;
-  font-weight: 400;
-  font-size: 48px;
-  margin: 0;
-}
-
-.arrow {
-  font-size: 20px;
-  color: #888;
-  text-align: right;
-}
-
-@media (max-width: 700px) {
-  .category {
-    grid-template-columns: 45px 1fr 30px;
-    padding: 25px 0;
-  }
-
-  .category h2 {
-    font-size: 36px;
-  }
-}
-
-
-
-
-
-.project-info p:last-child {
-  font-size: 12px;
-  color: #888;
-}
-
-.project-item.reverse {
-  grid-template-columns: 0.8fr 1.2fr;
-}
-
-.project-item.reverse .project-placeholder {
-  order: 2;
-}
-
-.project-item.reverse .project-info {
-  order: 1;
-}
-
-@media (max-width: 700px) {
-  .projects-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .project-page {
-    padding: 60px 8%;
-  }
-
-  h1 {
-    font-size: 56px;
-  }
-}
 </style>
