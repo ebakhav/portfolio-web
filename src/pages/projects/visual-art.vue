@@ -18,55 +18,70 @@
 
       <!-- Project 01 -->
       <article class="project-item">
-        <div class="project-image"></div>
+        <img src="/visual-art/img7.jpg" alt="Visual art project 1" class="project-image" />
+        
 
         <div class="project-info">
+        
           <p class="project-number">01 — VISUAL ART</p>
-          <h2>карина</h2>
+          <h2>Rome </h2>
           <p>
-           1 инфо
+           A series of oil paintings of Rome, capturing the city by day and by night, inspired by its architecture, atmosphere, and unique beauty.
           </p>
         </div>
       </article>
 
       <!-- Project 02 -->
       <article class="project-item reverse">
-        <div class="project-image"></div>
+        <img src="/visual-art/img6.jpg" alt="Visual art project 2" class="project-image" />
 
         <div class="project-info">
           <p class="project-number">02 — VISUAL ART</p>
-          <h2>картина</h2>
+          <h2>Pomegranate</h2>
           <p>
-            2 инфо
+            An acrylic painting of a pomegranate, focusing on fine details, texture, and realistic representation.
           </p>
         </div>
       </article>
 
       <!-- Project 03 -->
       <article class="project-item">
-        <div class="project-image"></div>
+        <img src="/visual-art/img3.jpg" alt="Visual art project 3" class="project-image" />
 
         <div class="project-info">
           <p class="project-number">03 — VISUAL ART</p>
-          <h2>картина </h2>
+          <h2>Sculpture</h2>
           <p>
-            3 инфо
+            A charcoal drawing of a sculpture, focusing on light, shadow, texture, and form.
           </p>
         </div>
       </article>
 
       <!-- Project 04 -->
       <article class="project-item reverse">
-        <div class="project-image"></div>
+        <img src="/visual-art/img4.jpg" alt="Visual art project 4" class="project-image" />
 
         <div class="project-info">
           <p class="project-number">04 — VISUAL ART</p>
-          <h2>картина</h2>
+          <h2>The Great Sphinx of Giza</h2>
           <p>
-            4 инфо
+            An encaustic painting of the Great Sphinx of Giza, created using a wax-based technique developed in the laboratory. The surface was finished with sand to enhance texture and evoke the atmosphere of the Egyptian landscape.
           </p>
         </div>
       </article>
+<!-- Project 05 -->
+      <article class="project-item">
+        <img src="/visual-art/img5.jpg" alt="Visual art project 3" class="project-image" />
+
+        <div class="project-info">
+          <p class="project-number">03 — VISUAL ART</p>
+          <h2>Ice </h2>
+          <p>
+            An encaustic painting depicting cracks in ice. By experimenting with the texture and transparency of the wax, I aimed to recreate the delicate layers, fractures, and translucent quality of ice.
+          </p>
+        </div>
+      </article>
+      
 
     </section>
 
@@ -129,8 +144,8 @@ h1 {
 
 .project-image {
   width: 100%;
-  aspect-ratio: 4 / 3;
-  background-color: #e9e6e0;
+  height: auto;
+  display: block;
 }
 
 .project-info {

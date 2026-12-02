@@ -1,7 +1,7 @@
  <script setup lang="ts">
  const categories = [
   { number: "01", title: "Video", path: "/works/video" },
-  { number: "02", title: "Photography", path: "/works/photography" },
+  { number: "02", title: "Digital", path: "/works/photography" },
   { number: "03", title: "Visual Art", path: "/works/visual-art" }
 ];
 </script>

@@ -1,14 +1,34 @@
+
+<script setup lang="ts">
+import { Home, User, FolderOpen, Mail } from "@lucide/vue";
+import { Button } from "@/components/ui/button";
+</script>
+
 <template>
   <div>
     <header class="navigation">
-      
-
       <nav>
-        <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
-        <RouterLink to="/works" class="nav-link">Projects</RouterLink>
-        <RouterLink to="/contact">Contact</RouterLink>
-        
+        <RouterLink to="/">
+          <Home :size="16" />
+          Home
+        </RouterLink>
+
+        <RouterLink to="/about">
+          <User :size="16" />
+          About
+        </RouterLink>
+
+        <RouterLink to="/works" class="nav-link">
+          <FolderOpen :size="16" />
+          Projects
+        </RouterLink>
+
+        <RouterLink to="/contact">
+          <Button variant="outline" size="sm">
+            <Mail :size="16" />
+            Contact
+          </Button>
+        </RouterLink>
       </nav>
     </header>
 
@@ -24,15 +44,21 @@
   padding: 25px 8%;
 }
 
-.navigation a {
-  color: #222;
-  text-decoration: none;
-  margin-left: 30px;
+.navigation nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
 }
 
-.navigation .logo {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 26px;
-  margin-left: 0;
+.navigation a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #222;
+  text-decoration: none;
+}
+
+.navigation a:hover {
+  opacity: 0.65;
 }
 </style>

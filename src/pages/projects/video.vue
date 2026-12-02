@@ -26,44 +26,52 @@
     <section class="flex flex-col gap-[60px] md:gap-[100px]">
 
       <article class="grid grid-cols-1 items-center gap-[25px] md:grid-cols-[1.2fr_0.8fr] md:gap-[60px]">
-        <div class="aspect-[4/3] w-full bg-[#e9e6e0]"></div>
+        <iframe
+  src="https://www.youtube.com/embed/IMgc26ikKbM"
+  title="Video project 1"
+  class="aspect-[4/3] w-full"
+  allowfullscreen
+></iframe>
 
         <div class="max-w-[400px]">
           <p class="text-[10px] tracking-[2px] text-[#888]">01 — VIDEO</p>
-          <h2 class="editorial-title my-5 text-[36px] font-normal">video</h2>
-          <p class="text-[14px] leading-[1.8] text-[#777]">1 инфо</p>
+          <h2 class="editorial-title my-5 text-[36px] font-normal">Reflection - Neighborhood</h2>
+          <p class="text-[14px] leading-[1.8] text-[#777]">1 A music video created as a final project, inspired by the song “Reflection” by The Neighbourhood.</p>
         </div>
       </article>
 
       <article class="grid grid-cols-1 items-center gap-[25px] md:grid-cols-[0.8fr_1.2fr] md:gap-[60px]">
-        <div class="aspect-[4/3] w-full bg-[#e9e6e0] md:order-2"></div>
+        <video
+  controls
+  preload="metadata"
+  class="aspect-[4/3] w-full bg-[#e9e6e0] object-cover md:order-2"
+>
+  <source src="/videos/video2.MOV" type="video/quicktime" />
+           </video>
 
         <div class="max-w-[400px] md:order-1">
-          <p class="text-[10px] tracking-[2px] text-[#888]">02 — VISUAL ART</p>
-          <h2 class="editorial-title my-5 text-[36px] font-normal">картина</h2>
-          <p class="text-[14px] leading-[1.8] text-[#777]">2 инфо</p>
+          <p class="text-[10px] tracking-[2px] text-[#888]">02 — VIDEO </p>
+          <h2 class="editorial-title my-5 text-[36px] font-normal">Obstacles.</h2>
+          <p class="text-[14px] leading-[1.8] text-[#777]">A short comedic video created in a humorous, lighthearted style</p>
         </div>
       </article>
 
       <article class="grid grid-cols-1 items-center gap-[25px] md:grid-cols-[1.2fr_0.8fr] md:gap-[60px]">
-        <div class="aspect-[4/3] w-full bg-[#e9e6e0]"></div>
+        <iframe
+  src="https://www.youtube.com/embed/Zry74VG-Chw"
+  title="Video project 3"
+  class="aspect-[4/3] w-full"
+  allowfullscreen
+></iframe>
 
         <div class="max-w-[400px]">
-          <p class="text-[10px] tracking-[2px] text-[#888]">03 — VISUAL ART</p>
-          <h2 class="editorial-title my-5 text-[36px] font-normal">картина</h2>
-          <p class="text-[14px] leading-[1.8] text-[#777]">3 инфо</p>
+          <p class="text-[10px] tracking-[2px] text-[#888]">03 — VIDEO</p>
+          <h2 class="editorial-title my-5 text-[36px] font-normal">You are not alone </h2>
+          <p class="text-[14px] leading-[1.8] text-[#777]">A short film exploring the meaning of life through cooking as a metaphor.</p>
         </div>
       </article>
 
-      <article class="grid grid-cols-1 items-center gap-[25px] md:grid-cols-[0.8fr_1.2fr] md:gap-[60px]">
-        <div class="aspect-[4/3] w-full bg-[#e9e6e0] md:order-2"></div>
-
-        <div class="max-w-[400px] md:order-1">
-          <p class="text-[10px] tracking-[2px] text-[#888]">04 — VISUAL ART</p>
-          <h2 class="editorial-title my-5 text-[36px] font-normal">картина</h2>
-          <p class="text-[14px] leading-[1.8] text-[#777]">4 инфо</p>
-        </div>
-      </article>
+    
 
     </section>
   </main>

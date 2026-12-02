@@ -20,16 +20,11 @@
         <p class="mb-[25px] text-[22px]">Hello, I'm Elvira.</p>
 
         <p>
-          I'm a Fine Arts student based in Valencia,
-          interested in visual communication, digital
-          design and creative technologies.
+          I'm a Fine Arts student based in Valencia, with an academic background in design from Münster School of Design (MSD), Germany, where I studied during 2025–2026.
         </p>
 
         <p>
-          I enjoy exploring the relationship between
-          image, composition and interaction, creating
-          visual experiences that combine creativity
-          and functionality.
+          My work spans visual communication, digital design and creative technologies. I work with 3D modelling in Blender, photography, video production and post-production, exploring the relationship between image, composition and interaction. I enjoy creating visual experiences that combine creativity, technical skills and functionality.
         </p>
       </div>
     </div>
